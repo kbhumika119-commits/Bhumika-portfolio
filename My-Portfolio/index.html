@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Blueprint grid backdrop, fixed behind everything -->
+    <div class="grid-backdrop" aria-hidden="true"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#top" class="nav-logo">
+                <img src="images/logo.png" alt="BK Logo" class="logo-img">
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link js-nav-link">About</a>
+                <a href="#skills" class="nav-link js-nav-link">Skills</a>
+                <a href="#projects" class="nav-link js-nav-link">Projects</a>
+                <a href="#contact" class="nav-link js-nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary nav-resume-btn">Resume</a>
+                <button class="theme-toggle js-theme-toggle" aria-label="Toggle light mode">
+                    <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                    <span class="toggle-label js-toggle-label">DARK</span>
+                </button>
+                <button class="hamburger js-hamburger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <div class="scan-line" aria-hidden="true"></div>
+        <div class="hero-inner">
+            <div class="hero-text">
+                <p class="eyebrow">[ SYS. 01 — IDENTITY ]</p>
+                <h1 class="hero-name">
+                    Hi, I'm <span class="accent">Bhumika</span>
+                </h1>
+                <h2 class="hero-role">
+                    <span class="js-role"></span><span class="cursor-blink">|</span>
+                </h2>
+                <p class="hero-desc">
+                    I design and build interactive interfaces — turning static markup
+                    into living systems with HTML, CSS &amp; JavaScript.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="portrait-frame">
+                    <div class="corner tl"></div><div class="corner tr"></div>
+                    <div class="corner bl"></div><div class="corner br"></div>
+                    <img src="images/profile.jpg" alt="Bhumika Portrait" class="portrait-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="portrait-fallback">B</div>
+                    <span class="frame-tag">FIG. A — PORTRAIT</span>
+                </div>
+                <!-- animated circuit/node diagram, signature element -->
+            <svg class="node-diagram" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle class="node-dot" cx="150" cy="150" r="5"/>
+                <path class="node-line" d="M150 150 L60 90"/>
+                <path class="node-line" d="M150 150 L240 90"/>
+                <path class="node-line" d="M150 150 L60 210"/>
+                <path class="node-line" d="M150 150 L240 210"/>
+                <path class="node-line" d="M150 150 L150 40"/>
+                <circle class="node-dot small" cx="60" cy="90" r="3.5"/>
+                <circle class="node-dot small" cx="240" cy="90" r="3.5"/>
+                <circle class="node-dot small" cx="60" cy="210" r="3.5"/>
+                <circle class="node-dot small" cx="240" cy="210" r="3.5"/>
+                <circle class="node-dot small" cx="150" cy="40" r="3.5"/>
+            </svg>
+            </div>
+        </div>
+        <a href="#about" class="scroll-cue js-scroll-cue" aria-label="Scroll to About">
+            <span></span>SCROLL
+        </a>
+      </section>
+
+<!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="scan-line" aria-hidden="true"></div>
+        <div class="section-inner reveal">
+            <p class="eyebrow">[ SYS. 02 — ABOUT ]</p>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <p class="about-text">
+                    I'm a frontend developer focused on building interfaces that respond
+                    to people in real time. My current track is Interactive Web Elements —
+                    the discipline of wiring up events, managing state, and mutating the
+                    DOM cleanly, without breaking the contract between markup and logic.
+                    I care about code that's easy to read six months from now, not just
+                    code that works today.
+                </p>
+                <ul class="about-facts">
+                    <li><span class="fact-label">Focus</span><span>UI Interactivity &amp; DOM</span></li>
+                    <li><span class="fact-label">Based in</span><span>Greater Lucknow, India</span></li>
+                    <li><span class="fact-label">Status</span><span>Open to internships</span></li>
+                    <li><span class="fact-label">Stack</span><span>HTML · CSS · JavaScript</span></li>
+                </ul>
+            </div>
+        </div>
+      </section>
+
+        <!-- ============ SKILLS ============ -->
+<section class="section section-alt" id="skills">
+  <div class="scan-line" aria-hidden="true"></div>
+  <div class="section-inner reveal">
+    <p class="eyebrow">[ SYS. 03 — CAPABILITIES ]</p>
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-list js-skills">
+      <div class="skill-row">
+        <div class="skill-label"><span>HTML5</span><span>90%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="90"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>CSS3</span><span>90%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="90"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>JavaScript</span><span>85%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="85"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>Java</span><span>50%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="50"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>Python</span><span>90%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="90"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>Graphic Designing</span><span>89%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="89"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>Video Editing</span><span>70%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="70"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>Digital Marketing</span><span>70%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="70"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>MS Office (Word, Excel, PowerPoint)</span><span>70%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="70"></div></div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-label"><span>GitHub</span><span>65%</span></div>
+        <div class="skill-track"><div class="skill-fill js-skill-fill" data-value="65"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+    <div class="scan-line" aria-hidden="true"></div>
+    <div class="section-inner reveal">
+      <p class="eyebrow">[ SYS. 04 — OUTPUT LOG ]</p>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="filter-row js-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="javascript">JavaScript</button>
+        <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+      </div>
+
+      <div class="project-grid js-project-grid">
+        <article class="project-card" data-category="javascript">
+          <div class="project-thumb">01</div>
+          <h3>Dark Mode Toggle</h3>
+          <p>A theme switcher using classList + localStorage to persist state.</p>
+          <div class="project-tags">
+            <span>JS</span>
+            <span>DOM</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="fullstack javascript bootstrap">
+          <div class="project-thumb">02</div>
+          <h3>Hospital Management System</h3>
+          <p>A full-stack hospital management system with patient records, appointment scheduling, and responsive UI.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+            <span>Bootstrap</span>
+            <span>Node.js</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend javascript">
+          <div class="project-thumb">03</div>
+          <h3>Travel & Tour Website</h3>
+          <p>A responsive travel website showcasing destinations, tour packages, and booking information.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-thumb">04</div>
+          <h3>Personality Prediction App</h3>
+          <p>A Python-powered application that predicts personality traits based on user responses.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend">
+           <div class="project-thumb">05</div>
+           <h3>Arithmetic Calculator</h3>
+           <p>A clean calculator interface designed for performing basic arithmetic operations.</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+        </article>
+
+        <article class="project-card" data-category="frontend bootstrap">
+          <div class="project-thumb">06</div>
+          <h3>Image Gallery</h3>
+          <p>A responsive image gallery featuring a modern grid layout built with Bootstrap.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Bootstrap</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend">
+          <div class="project-thumb">07</div>
+          <h3>Static Webpage Design</h3>
+          <p>A visually appealing static webpage focusing on responsive layout and modern UI design.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend">
+          <div class="project-thumb">08</div>
+          <h3>Travel Agency Website</h3>
+          <p>A responsive landing page designed for a travel agency with engaging visuals and call-to-action sections.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="javascript bootstrap">
+          <div class="project-thumb">09</div>
+          <h3>To-Do List</h3>
+          <p>A task management application with add, edit, delete, and complete features using local storage.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="frontend javascript bootstrap">
+          <div class="project-thumb">10</div>
+          <h3>Personal Portfolio</h3>
+          <p>A modern portfolio website showcasing my skills, projects, certificates, and contact information.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section-alt" id="contact">
+  <div class="scan-line" aria-hidden="true"></div>
+  <div class="section-inner reveal">
+    <p class="eyebrow">[ SYS. 05 — CONNECT ]</p>
+    <h2 class="section-title">Get in Touch</h2>
+
+    <form class="contact-form js-contact-form" novalidate>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <span class="error-msg js-error"></span>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <span class="error-msg js-error"></span>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <span class="error-msg js-error"></span>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-status js-form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+ <footer class="footer reveal">
+  <div class="footer-line" aria-hidden="true"></div>
+
+  <div class="footer-inner">
+    <p class="eyebrow">[ SYS. 06 — CONNECT ]</p>
+    <p class="footer-copy">&copy; 2026 Bhumika. Built with HTML, CSS &amp; JavaScript.</p>
+
+    <div class="footer-links">
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kbhumika119@gmail.com" target="_blank" rel="noopener" class="footer-icon" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+      <a href="https://github.com/kbhumika119-commits" target="_blank" rel="noopener" class="footer-icon" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/bhumika-kumari-44112a342" target="_blank" rel="noopener" class="footer-icon" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="11" x2="8" y2="16"/><line x1="8" y1="8" x2="8" y2="8"/><path d="M12 16v-3a2 2 0 0 1 4 0v3"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+  <button class="back-to-top js-back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
